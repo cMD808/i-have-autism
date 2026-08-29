@@ -1,0 +1,11 @@
+{
+  "name": "i-have-autism",
+  "version": "1.0.0",
+  "description": "Literal, direct, structured output for autistic readers. No figurative language. No ambiguity.",
+  "license": "MIT",
+  "keywords": ["autism", "literal-communication", "accessibility", "structured-output"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/i-have-autism"
+  }
+}
